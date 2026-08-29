@@ -24,6 +24,7 @@ app.use('/api/urls', require('./routes/url'));
 
 app.get('/:code', require('./controllers/urlController').redirect);
 
-app.listen(process.env.PORT, () => {
-  console.log(`Server running on http://localhost:${process.env.PORT}`);
+const PORT = process.env.PORT || 5000;
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
 }); 
