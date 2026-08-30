@@ -1,5 +1,5 @@
 const shortid = require('shortid');
-const Url = require('../models/Url');
+const Url = require('../models/url');
 
 exports.shorten = async (req, res) => {
   try {
